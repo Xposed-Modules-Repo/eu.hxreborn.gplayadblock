@@ -15,22 +15,14 @@
   <a href="https://t.me/PlayStoreAdblock"><img src="https://img.shields.io/badge/Updates-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Updates on Telegram"></a>
 </p>
 
-## Screenshots
+## Demo
 
-<div align="center">
-
-<table>
-  <tr>
-    <th>Stock</th>
-    <th>Patched</th>
-  </tr>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/playstore-adblock/master/assets/before.png" width="250" alt="Stock: sponsored app above the real result"></td>
-    <td><img src="https://raw.githubusercontent.com/hxreborn/playstore-adblock/master/assets/after.png" width="250" alt="Patched: sponsored app removed"></td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hxreborn/playstore-adblock/master/assets/demo_dark.gif">
+    <img src="https://raw.githubusercontent.com/hxreborn/playstore-adblock/master/assets/demo_light.gif" width="800" alt="Sponsored apps leave the search results, results sort by downloads, and extra account menu rows disappear">
+  </picture>
+</p>
 
 ## Requirements
 
@@ -59,12 +51,13 @@ first APK in a release, which is Core.
 
 Turn on the ones you want in the settings app. Ad blocking works without them:
 
-- **Content**: editorial promotion cards, and the pre-registration games, promoted search, Play shorts
-  and bite-size dramas shelves
+- **Content**: editorial promotion cards, and the pre-registration games, promoted search, Play shorts,
+  bite-size dramas and device deals shelves
 - **Sort search results** adds a **Sort** chip to Play Store search results on phones, with
   **Most downloaded** and **Highest rated**
 - **Account menu**: notification badge, Help & feedback, Personalization, Play Points reminder,
-  Notifications & offers, Payments & subscriptions, experimental features, Library, Play Pass
+  Notifications & offers, Payments & subscriptions, experimental features, Library, Play Pass,
+  Google AI plan
 - **Manage apps & device**: Play Protect, device sync, Ratings & reviews, Contributions
 - **Navigation**: the Games, Apps, Books and You tabs, a minimal Search home, the tab Play Store opens on
 - **Play Store updates**: block Play Store self-updates. Other apps still update
